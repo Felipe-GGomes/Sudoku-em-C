@@ -27,7 +27,7 @@ Isso coloca o 8 na linha 1, coluna 1. O jogo termina quando o tabuleiro estiver 
 Com o GCC instalado:
 
 ```bash
-gcc Codigo_em_C -x c -o sudoku
+gcc sudoku.c -o sudoku
 ./sudoku
 ```
 
